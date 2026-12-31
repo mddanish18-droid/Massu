@@ -1,0 +1,13 @@
+[build]
+  publish = "Massu-Garden"
+
+# Keep links to the old subfolder address working.
+[[redirects]]
+  from = "/Massu-Garden/*"
+  to = "/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/massu-garden/*"
+  to = "/:splat"
+  status = 301
